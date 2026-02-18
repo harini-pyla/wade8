@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Country and Capital</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #capital {
+            color: rgb(255, 0, 0);         
+            font-weight: bold;   
+            font-size: 24px;      
+            margin-top: 20px;
+        }
+    </style>
+
+    <script>
+        function showCapital() {
+            var country = document.getElementById("country").value;
+            var capitalText = "";
+
+            if (country == "India") {
+                capitalText = "New Delhi";
+            }
+            else if (country == "USA") {
+                capitalText = "Washington, D.C.";
+            }
+            else if (country == "UK") {
+                capitalText = "London";
+            }
+            else if (country == "Japan") {
+                capitalText = "Tokyo";
+            }
+            else if (country == "Australia") {
+                capitalText = "Canberra";
+            }
+
+            document.getElementById("capital").innerHTML = capitalText;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>Select a Country</h2>
+
+    <select id="country" onchange="showCapital()">
+        <option value="">-- Select Country --</option>
+        <option value="India">India</option>
+        <option value="USA">USA</option>
+        <option value="UK">UK</option>
+        <option value="Japan">Japan</option>
+        <option value="Australia">Australia</option>
+    </select>
+
+    <div id="capital"></div>
+
+</body>
+</html>
